@@ -1,2 +1,9 @@
-# Pharmaceutical-Manufacturing-Quality-Analysis
-Pharmaceutical manufacturing and quality analysis using MySQL, covering batch production, quality inspections, rejection trends, and product performance.
+
+### Entity Relationship Diagram (ERD)
+
+The following diagram illustrates the database structure,
+primary keys, foreign keys, and relationships between
+the four tables.
+
+```mermaid
+PASTE THE MERMAID DIAGRAM HERE
