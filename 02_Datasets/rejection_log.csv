@@ -1,0 +1,245 @@
+rejection_id,batch_id,equipment_stage,defect_category,rejected_quantity,inspection_disposition
+REJ00001,BTH20250001,Coating,Coating defect,181,Rejected
+REJ00002,BTH20250001,Compression,Capping,191,Under Investigation
+REJ00003,BTH20250001,Inspection,Broken units,174,Rejected
+REJ00004,BTH20250001,Packing,Printing error,202,Rejected
+REJ00005,BTH20250002,Filling,Fill volume variation,80,Rejected
+REJ00006,BTH20250002,Compression,Chipping,107,Under Investigation
+REJ00007,BTH20250002,Packing,Printing error,96,Reworked
+REJ00008,BTH20250002,Filling,Fill volume variation,93,Rejected
+REJ00009,BTH20250002,Coating,Coating defect,93,Reworked
+REJ00010,BTH20250003,Packing,Printing error,106,Rejected
+REJ00011,BTH20250003,Inspection,Broken units,127,Reworked
+REJ00012,BTH20250003,Filling,Leakage,124,Under Investigation
+REJ00013,BTH20250004,Filling,Leakage,124,Rejected
+REJ00014,BTH20250004,Filling,Leakage,110,Reworked
+REJ00015,BTH20250004,Coating,Coating defect,119,Under Investigation
+REJ00016,BTH20250004,Filling,Fill volume variation,128,Under Investigation
+REJ00017,BTH20250004,Compression,Capping,156,Under Investigation
+REJ00018,BTH20250005,Compression,Weight variation,107,Rejected
+REJ00019,BTH20250005,Compression,Weight variation,93,Reworked
+REJ00020,BTH20250005,Packing,Printing error,89,Reworked
+REJ00021,BTH20250005,Compression,Capping,110,Rejected
+REJ00022,BTH20250006,Inspection,Broken units,104,Under Investigation
+REJ00023,BTH20250006,Filling,Fill volume variation,114,Under Investigation
+REJ00024,BTH20250006,Packing,Printing error,110,Under Investigation
+REJ00025,BTH20250006,Packing,Printing error,83,Reworked
+REJ00026,BTH20250007,Compression,Capping,129,Reworked
+REJ00027,BTH20250007,Packing,Printing error,126,Under Investigation
+REJ00028,BTH20250007,Packing,Packaging defect,139,Under Investigation
+REJ00029,BTH20250007,Filling,Fill volume variation,137,Under Investigation
+REJ00030,BTH20250007,Compression,Weight variation,121,Under Investigation
+REJ00031,BTH20250008,Inspection,Broken units,91,Under Investigation
+REJ00032,BTH20250008,Coating,Coating defect,89,Rejected
+REJ00033,BTH20250008,Filling,Leakage,112,Rejected
+REJ00034,BTH20250008,Inspection,Broken units,105,Under Investigation
+REJ00035,BTH20250009,Compression,Chipping,155,Under Investigation
+REJ00036,BTH20250009,Packing,Packaging defect,165,Under Investigation
+REJ00037,BTH20250009,Compression,Chipping,172,Reworked
+REJ00038,BTH20250009,Inspection,Broken units,155,Under Investigation
+REJ00039,BTH20250010,Filling,Leakage,96,Rejected
+REJ00040,BTH20250010,Inspection,Broken units,88,Rejected
+REJ00041,BTH20250010,Coating,Coating defect,82,Rejected
+REJ00042,BTH20250011,Coating,Coating defect,58,Under Investigation
+REJ00043,BTH20250011,Compression,Chipping,73,Under Investigation
+REJ00044,BTH20250011,Packing,Packaging defect,90,Rejected
+REJ00045,BTH20250011,Packing,Packaging defect,77,Reworked
+REJ00046,BTH20250011,Coating,Coating defect,80,Rejected
+REJ00047,BTH20250012,Compression,Capping,119,Rejected
+REJ00048,BTH20250012,Coating,Coating defect,95,Rejected
+REJ00049,BTH20250012,Inspection,Broken units,129,Reworked
+REJ00050,BTH20250012,Compression,Chipping,131,Reworked
+REJ00051,BTH20250013,Compression,Capping,55,Rejected
+REJ00052,BTH20250013,Compression,Chipping,53,Reworked
+REJ00053,BTH20250013,Packing,Packaging defect,41,Reworked
+REJ00054,BTH20250014,Compression,Chipping,83,Rejected
+REJ00055,BTH20250014,Filling,Fill volume variation,74,Rejected
+REJ00056,BTH20250014,Compression,Weight variation,68,Under Investigation
+REJ00057,BTH20250014,Inspection,Broken units,84,Rejected
+REJ00058,BTH20250014,Filling,Leakage,71,Rejected
+REJ00059,BTH20250015,Packing,Printing error,102,Rejected
+REJ00060,BTH20250015,Coating,Coating defect,92,Under Investigation
+REJ00061,BTH20250015,Compression,Weight variation,117,Under Investigation
+REJ00062,BTH20250015,Compression,Capping,80,Reworked
+REJ00063,BTH20250016,Packing,Packaging defect,83,Reworked
+REJ00064,BTH20250016,Compression,Capping,72,Rejected
+REJ00065,BTH20250016,Packing,Packaging defect,59,Under Investigation
+REJ00066,BTH20250016,Compression,Capping,91,Rejected
+REJ00067,BTH20250017,Inspection,Broken units,61,Rejected
+REJ00068,BTH20250017,Inspection,Broken units,66,Reworked
+REJ00069,BTH20250017,Compression,Capping,58,Rejected
+REJ00070,BTH20250017,Filling,Fill volume variation,72,Rejected
+REJ00071,BTH20250018,Compression,Weight variation,38,Rejected
+REJ00072,BTH20250018,Packing,Printing error,45,Reworked
+REJ00073,BTH20250018,Compression,Weight variation,39,Rejected
+REJ00074,BTH20250018,Filling,Leakage,46,Rejected
+REJ00075,BTH20250019,Inspection,Broken units,55,Rejected
+REJ00076,BTH20250019,Filling,Leakage,57,Under Investigation
+REJ00077,BTH20250019,Inspection,Broken units,43,Rejected
+REJ00078,BTH20250019,Packing,Printing error,42,Rejected
+REJ00079,BTH20250020,Compression,Chipping,68,Rejected
+REJ00080,BTH20250020,Compression,Chipping,76,Rejected
+REJ00081,BTH20250020,Packing,Printing error,74,Rejected
+REJ00082,BTH20250020,Compression,Chipping,100,Under Investigation
+REJ00083,BTH20250020,Filling,Leakage,94,Reworked
+REJ00084,BTH20250021,Filling,Leakage,131,Reworked
+REJ00085,BTH20250021,Coating,Coating defect,135,Rejected
+REJ00086,BTH20250021,Compression,Weight variation,133,Under Investigation
+REJ00087,BTH20250021,Coating,Coating defect,151,Reworked
+REJ00088,BTH20250021,Filling,Leakage,170,Reworked
+REJ00089,BTH20250022,Compression,Weight variation,26,Rejected
+REJ00090,BTH20250022,Packing,Printing error,27,Reworked
+REJ00091,BTH20250022,Filling,Leakage,26,Reworked
+REJ00092,BTH20250022,Inspection,Broken units,23,Rejected
+REJ00093,BTH20250023,Filling,Leakage,137,Under Investigation
+REJ00094,BTH20250023,Filling,Leakage,148,Under Investigation
+REJ00095,BTH20250023,Compression,Capping,122,Under Investigation
+REJ00096,BTH20250024,Compression,Chipping,45,Under Investigation
+REJ00097,BTH20250024,Filling,Fill volume variation,51,Reworked
+REJ00098,BTH20250024,Inspection,Broken units,45,Rejected
+REJ00099,BTH20250024,Filling,Fill volume variation,46,Reworked
+REJ00100,BTH20250024,Coating,Coating defect,64,Reworked
+REJ00101,BTH20250025,Inspection,Broken units,66,Under Investigation
+REJ00102,BTH20250025,Filling,Leakage,68,Rejected
+REJ00103,BTH20250025,Coating,Coating defect,92,Under Investigation
+REJ00104,BTH20250025,Filling,Fill volume variation,67,Rejected
+REJ00105,BTH20250026,Packing,Printing error,27,Reworked
+REJ00106,BTH20250026,Packing,Printing error,19,Rejected
+REJ00107,BTH20250026,Compression,Chipping,26,Under Investigation
+REJ00108,BTH20250026,Compression,Weight variation,14,Rejected
+REJ00109,BTH20250027,Inspection,Broken units,169,Under Investigation
+REJ00110,BTH20250027,Filling,Leakage,178,Reworked
+REJ00111,BTH20250027,Inspection,Broken units,158,Reworked
+REJ00112,BTH20250027,Inspection,Broken units,146,Reworked
+REJ00113,BTH20250027,Compression,Chipping,184,Under Investigation
+REJ00114,BTH20250028,Coating,Coating defect,39,Reworked
+REJ00115,BTH20250028,Filling,Leakage,33,Reworked
+REJ00116,BTH20250028,Inspection,Broken units,51,Rejected
+REJ00117,BTH20250028,Compression,Chipping,42,Rejected
+REJ00118,BTH20250029,Compression,Weight variation,86,Rejected
+REJ00119,BTH20250029,Packing,Printing error,60,Reworked
+REJ00120,BTH20250029,Compression,Weight variation,91,Under Investigation
+REJ00121,BTH20250029,Packing,Printing error,72,Reworked
+REJ00122,BTH20250029,Compression,Weight variation,88,Reworked
+REJ00123,BTH20250030,Filling,Leakage,70,Under Investigation
+REJ00124,BTH20250030,Packing,Printing error,71,Under Investigation
+REJ00125,BTH20250030,Compression,Chipping,79,Reworked
+REJ00126,BTH20250030,Compression,Chipping,63,Under Investigation
+REJ00127,BTH20250030,Inspection,Broken units,70,Rejected
+REJ00128,BTH20250031,Coating,Coating defect,54,Reworked
+REJ00129,BTH20250031,Filling,Leakage,53,Reworked
+REJ00130,BTH20250031,Packing,Printing error,53,Reworked
+REJ00131,BTH20250031,Packing,Printing error,64,Reworked
+REJ00132,BTH20250032,Compression,Weight variation,231,Rejected
+REJ00133,BTH20250032,Coating,Coating defect,216,Rejected
+REJ00134,BTH20250032,Compression,Chipping,212,Rejected
+REJ00135,BTH20250033,Filling,Fill volume variation,30,Rejected
+REJ00136,BTH20250033,Compression,Weight variation,47,Reworked
+REJ00137,BTH20250033,Packing,Printing error,38,Reworked
+REJ00138,BTH20250033,Coating,Coating defect,36,Rejected
+REJ00139,BTH20250034,Compression,Capping,72,Under Investigation
+REJ00140,BTH20250034,Filling,Leakage,88,Rejected
+REJ00141,BTH20250034,Packing,Printing error,74,Reworked
+REJ00142,BTH20250034,Compression,Capping,61,Reworked
+REJ00143,BTH20250035,Filling,Leakage,107,Rejected
+REJ00144,BTH20250035,Compression,Capping,109,Reworked
+REJ00145,BTH20250035,Packing,Packaging defect,118,Rejected
+REJ00146,BTH20250035,Packing,Packaging defect,97,Under Investigation
+REJ00147,BTH20250036,Filling,Leakage,93,Reworked
+REJ00148,BTH20250036,Filling,Fill volume variation,98,Under Investigation
+REJ00149,BTH20250036,Compression,Weight variation,89,Under Investigation
+REJ00150,BTH20250036,Coating,Coating defect,101,Rejected
+REJ00151,BTH20250037,Compression,Capping,174,Reworked
+REJ00152,BTH20250037,Coating,Coating defect,162,Reworked
+REJ00153,BTH20250037,Coating,Coating defect,190,Reworked
+REJ00154,BTH20250038,Filling,Fill volume variation,77,Reworked
+REJ00155,BTH20250038,Filling,Fill volume variation,88,Rejected
+REJ00156,BTH20250038,Compression,Capping,90,Under Investigation
+REJ00157,BTH20250038,Coating,Coating defect,98,Reworked
+REJ00158,BTH20250038,Compression,Capping,72,Under Investigation
+REJ00159,BTH20250039,Coating,Coating defect,60,Reworked
+REJ00160,BTH20250039,Coating,Coating defect,51,Reworked
+REJ00161,BTH20250039,Compression,Chipping,62,Reworked
+REJ00162,BTH20250040,Filling,Fill volume variation,114,Reworked
+REJ00163,BTH20250040,Packing,Packaging defect,106,Reworked
+REJ00164,BTH20250040,Filling,Leakage,92,Rejected
+REJ00165,BTH20260041,Compression,Capping,90,Rejected
+REJ00166,BTH20260041,Compression,Capping,82,Under Investigation
+REJ00167,BTH20260041,Packing,Printing error,82,Under Investigation
+REJ00168,BTH20260041,Coating,Coating defect,87,Under Investigation
+REJ00169,BTH20260042,Coating,Coating defect,89,Under Investigation
+REJ00170,BTH20260042,Coating,Coating defect,105,Reworked
+REJ00171,BTH20260042,Compression,Capping,104,Rejected
+REJ00172,BTH20260043,Filling,Fill volume variation,172,Under Investigation
+REJ00173,BTH20260043,Filling,Fill volume variation,173,Under Investigation
+REJ00174,BTH20260043,Packing,Packaging defect,140,Rejected
+REJ00175,BTH20260043,Coating,Coating defect,153,Reworked
+REJ00176,BTH20260044,Filling,Fill volume variation,109,Reworked
+REJ00177,BTH20260044,Compression,Capping,100,Reworked
+REJ00178,BTH20260044,Filling,Fill volume variation,102,Under Investigation
+REJ00179,BTH20260044,Packing,Printing error,114,Reworked
+REJ00180,BTH20260045,Compression,Weight variation,187,Under Investigation
+REJ00181,BTH20260045,Filling,Fill volume variation,162,Under Investigation
+REJ00182,BTH20260045,Compression,Weight variation,195,Rejected
+REJ00183,BTH20260045,Packing,Packaging defect,163,Under Investigation
+REJ00184,BTH20260046,Compression,Capping,63,Rejected
+REJ00185,BTH20260046,Filling,Leakage,75,Reworked
+REJ00186,BTH20260046,Packing,Packaging defect,65,Reworked
+REJ00187,BTH20260046,Packing,Printing error,82,Under Investigation
+REJ00188,BTH20260047,Inspection,Broken units,91,Reworked
+REJ00189,BTH20260047,Packing,Printing error,76,Rejected
+REJ00190,BTH20260047,Coating,Coating defect,79,Under Investigation
+REJ00191,BTH20260048,Compression,Chipping,90,Reworked
+REJ00192,BTH20260048,Inspection,Broken units,99,Rejected
+REJ00193,BTH20260048,Inspection,Broken units,93,Reworked
+REJ00194,BTH20260048,Compression,Capping,105,Rejected
+REJ00195,BTH20260049,Packing,Packaging defect,122,Reworked
+REJ00196,BTH20260049,Coating,Coating defect,90,Reworked
+REJ00197,BTH20260049,Inspection,Broken units,89,Rejected
+REJ00198,BTH20260049,Packing,Printing error,88,Rejected
+REJ00199,BTH20260049,Inspection,Broken units,114,Under Investigation
+REJ00200,BTH20260050,Compression,Chipping,111,Reworked
+REJ00201,BTH20260050,Inspection,Broken units,105,Reworked
+REJ00202,BTH20260050,Filling,Leakage,134,Reworked
+REJ00203,BTH20260050,Inspection,Broken units,107,Under Investigation
+REJ00204,BTH20260050,Packing,Printing error,102,Reworked
+REJ00205,BTH20260051,Compression,Chipping,282,Under Investigation
+REJ00206,BTH20260051,Filling,Leakage,266,Rejected
+REJ00207,BTH20260051,Packing,Packaging defect,316,Rejected
+REJ00208,BTH20260052,Filling,Leakage,136,Under Investigation
+REJ00209,BTH20260052,Packing,Printing error,137,Under Investigation
+REJ00210,BTH20260052,Compression,Capping,139,Reworked
+REJ00211,BTH20260052,Inspection,Broken units,111,Reworked
+REJ00212,BTH20260053,Packing,Printing error,150,Rejected
+REJ00213,BTH20260053,Compression,Capping,156,Reworked
+REJ00214,BTH20260053,Compression,Chipping,167,Under Investigation
+REJ00215,BTH20260054,Compression,Chipping,48,Rejected
+REJ00216,BTH20260054,Compression,Capping,45,Under Investigation
+REJ00217,BTH20260054,Packing,Printing error,34,Under Investigation
+REJ00218,BTH20260054,Coating,Coating defect,31,Reworked
+REJ00219,BTH20260055,Filling,Fill volume variation,102,Under Investigation
+REJ00220,BTH20260055,Inspection,Broken units,139,Rejected
+REJ00221,BTH20260055,Compression,Capping,125,Reworked
+REJ00222,BTH20260055,Filling,Leakage,117,Under Investigation
+REJ00223,BTH20260055,Filling,Fill volume variation,104,Under Investigation
+REJ00224,BTH20260056,Filling,Fill volume variation,128,Rejected
+REJ00225,BTH20260056,Compression,Weight variation,124,Under Investigation
+REJ00226,BTH20260056,Packing,Packaging defect,127,Reworked
+REJ00227,BTH20260056,Coating,Coating defect,96,Under Investigation
+REJ00228,BTH20260056,Filling,Leakage,104,Rejected
+REJ00229,BTH20260057,Filling,Fill volume variation,107,Reworked
+REJ00230,BTH20260057,Packing,Printing error,121,Rejected
+REJ00231,BTH20260057,Coating,Coating defect,118,Rejected
+REJ00232,BTH20260058,Compression,Capping,52,Rejected
+REJ00233,BTH20260058,Coating,Coating defect,75,Under Investigation
+REJ00234,BTH20260058,Packing,Printing error,74,Under Investigation
+REJ00235,BTH20260058,Filling,Leakage,71,Rejected
+REJ00236,BTH20260058,Packing,Printing error,70,Rejected
+REJ00237,BTH20260059,Coating,Coating defect,71,Under Investigation
+REJ00238,BTH20260059,Compression,Capping,62,Under Investigation
+REJ00239,BTH20260059,Packing,Packaging defect,81,Under Investigation
+REJ00240,BTH20260059,Filling,Fill volume variation,64,Under Investigation
+REJ00241,BTH20260060,Packing,Printing error,183,Reworked
+REJ00242,BTH20260060,Filling,Leakage,152,Under Investigation
+REJ00243,BTH20260060,Inspection,Broken units,180,Reworked
+REJ00244,BTH20260060,Compression,Chipping,179,Reworked
