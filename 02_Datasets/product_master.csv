@@ -1,0 +1,13 @@
+product_id,product_name,dosage_form,strength,packaging_type,standard_batch_size
+PRD001,Paracetamol Tablets,Tablet,500 mg,Blister,100000
+PRD002,Amoxicillin Capsules,Capsule,250 mg,Blister,80000
+PRD003,Cetirizine Tablets,Tablet,10 mg,Blister,120000
+PRD004,Metformin Tablets,Tablet,500 mg,Blister,100000
+PRD005,Azithromycin Tablets,Tablet,500 mg,Blister,60000
+PRD006,Omeprazole Capsules,Capsule,20 mg,Strip,75000
+PRD007,Ibuprofen Tablets,Tablet,400 mg,Blister,90000
+PRD008,Pantoprazole Tablets,Tablet,40 mg,Alu-Alu,85000
+PRD009,Vitamin C Tablets,Tablet,500 mg,Bottle,100000
+PRD010,ORS Powder,Powder,21.8 g,Sachet,50000
+PRD011,Diclofenac Tablets,Tablet,50 mg,Blister,70000
+PRD012,Multivitamin Tablets,Tablet,Standard,Bottle,90000
